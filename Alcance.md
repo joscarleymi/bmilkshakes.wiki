@@ -1,5 +1,5 @@
 ## El sistema va a permitir:
-1:Ingresar a la pagina a ver los productos que ofrecemos.
-2:Comunicarse con el administrador de la pagina para preguntar o consultar.
-3:Consultar sobre los productos
-4:Consultar sobre la empresa
+1. Ingresar a la pagina a ver los productos que ofrecemos.
+2. Comunicarse con el administrador de la pagina para preguntar o consultar.
+3. Consultar sobre los productos
+4. Consultar sobre la empresa
