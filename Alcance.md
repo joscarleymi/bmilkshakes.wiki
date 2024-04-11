@@ -3,3 +3,4 @@
 2. Comunicarse con el administrador de la pagina para preguntar o consultar.
 3. Consultar información sobre los productos
 4. Consultar información sobre la empresa
+5.Seguridad  en la Pagina.
