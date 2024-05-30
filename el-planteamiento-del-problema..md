@@ -1,3 +1,3 @@
-En el mercado de bebidas refrescantes, existe una demanda creciente por productos innovadores y de alta calidad. La comunidad educativa Fe y Alegría Aures carece de opciones de bebidas refrescantes que sean variadas, de calidad y accesibles. Muchos miembros de la comunidad no conocen lo que es un frappe.
+En el mercado de bebidas refrescantes, existe una demanda creciente por productos innovadores y de alta calidad. La comunidad Robledo Aures carece de opciones de bebidas refrescantes que sean variadas, de calidad y accesibles. Muchos miembros de la comunidad no conocen lo que es un frappe.
 
 "Delicious Frost" busca resolver estos problemas ofreciendo frappes de sabores innovadores (Oreo, café, limón) y accesibles económicamente. Además, se propone educar a la comunidad sobre los frappes, creando una nueva tendencia de consumo en bebidas refrescantes.
