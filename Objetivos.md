@@ -1,5 +1,5 @@
 ### Objetivo general:
-Realizar la producción de frappe de buena calidad. Queremos ofrecer múltiples opciones deliciosas, esto se logrará a través de recetas innovadoras y ingredientes frescos de alta calidad que nos ayudaran a entregarle al cliente un producto disfrutable que no se arrepentirán de comprar. Queremos crear una bebida que se pueda disfrutar en cualquier momento y que sea la mejor opción siempre para calmar nuestros antojos.
+Realizar una plataforma para lograr la producción y la distribución de frappe de buena calidad. Queremos ofrecer múltiples opciones deliciosas, esto se logrará a través de recetas innovadoras y ingredientes frescos de alta calidad que nos ayudaran a entregarle al cliente un producto disfrutable que no se arrepentirán de comprar. Queremos crear una bebida que se pueda disfrutar en cualquier momento y que sea la mejor opción siempre para calmar nuestros antojos.
 
 ### Objetivos específicos:
 * Objetivo 1: Innovar en la manera en que los clientes acceden al producto.
